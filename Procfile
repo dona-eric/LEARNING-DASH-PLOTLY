@@ -1,1 +1,1 @@
-web: gunicorn main:server --bind
+web: gunicorn dash_app:server

@@ -21,7 +21,7 @@ store = load_csv('stores', delimiter=';')
 train = load_csv('train_data', delimiter=';')
 print(store)
 app = Dash(__name__, suppress_callback_exceptions=True)
-
+server = app.server
 app.layout= html.Div([
         html.Img(src="https://github.com/dona-eric/Learning-Quarto-to-create-website/blob/main/images/dtech-africa-logo.png",
                  style={"width":"80px", "height":"100px","margin":"auto"}),
@@ -181,7 +181,8 @@ def type_store(type):
 if __name__=="__main__":
     app.run(
         #debug=True,
-        host='127.0.0.1',
+        host='0.0.0.0',
+        port="8050"
         #use_reloader = True
     )
 
