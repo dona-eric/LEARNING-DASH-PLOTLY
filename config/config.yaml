@@ -1,0 +1,12 @@
+version: 1
+description: ""
+
+data:
+  stores:
+    path: "data/walmart/stores.csv"
+  train_data:
+    path: 'data/walmart/train.csv'
+  features:
+    path: "data/walmart/features.csv"
+
+published: True
